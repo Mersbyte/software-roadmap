@@ -1,8 +1,8 @@
 {
   "name": "software-roadmap",
   "displayName": "Software Roadmap",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Get a personal, realistic roadmap to learn software, even from zero. Claude interviews you about your goal, time, budget, country and level, researches real job listings and resources, then builds a step-by-step plan. Works in any language.",
-  "author": { "name": "Mers", "url": "https://github.com/Mersbyte" },
+  "author": { "name": "Mersbyte", "url": "https://github.com/Mersbyte" },
   "license": "MIT"
 }

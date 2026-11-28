@@ -1,7 +1,7 @@
 {
   "name": "software-roadmap",
   "owner": {
-    "name": "Mers"
+    "name": "Mersbyte"
   },
   "description": "A plugin that builds a personal, realistic software learning roadmap, even from zero.",
   "plugins": [
