@@ -4,8 +4,6 @@
 
 Claude interviews you first (your goal, time, budget, country, level, how you like to learn), researches real job listings and resources, and then builds a step-by-step roadmap made for you. Works in any language: Claude answers in the language you write in.
 
-[🇹🇷 Türkçe açıklama aşağıda](#türkçe)
-
 ## What it does
 
 1. **You choose a test**
@@ -54,30 +52,3 @@ Claude will ask whether you want the detailed or the short test, and start.
 ## Contributing
 
 Ideas for better questions, new fields or better resources are welcome. Open an issue or a pull request.
-
----
-
-## Türkçe
-
-**Yazılım öğrenmek için kişiye özel, gerçekçi bir yol haritası. Hiçbir şey bilmesen bile.**
-
-Claude önce seninle bir mülakat yapar: hedefin, zamanın, bütçen, ülken, seviyen, nasıl öğrenmeyi sevdiğin. Sonra gerçek iş ilanlarını ve kaynakları araştırır ve sana özel adım adım bir roadmap çıkarır. Her dilde çalışır, Claude hangi dilde yazarsan o dilde cevap verir.
-
-### Nasıl çalışır?
-
-1. **Test seçersin:** Detaylı test (önerilen, 10-15 dakika) ya da kısa test (8 soru, yaklaşık 3 dakika).
-2. **Claude küçük turlar halinde soru sorar:** hedef, süre, haftalık saat, bütçe (ücretsiz / tek seferlik / aylık), ülke ve gitmek istediğin ülke, seviye, İngilizce, matematik, öğrenme tarzı, daha önce deneyip bırakıp bırakmadığın ve alana özel sorular (ör. siber güvenlikte red team mi, blue team mi).
-3. **Claude araştırır:** ülkendeki gerçek iş ilanları ve junior maaşları, hayalindeki şirketin kullandığı teknolojiler, bütçene göre en iyi ücretsiz veya ücretli kaynaklar.
-4. **Roadmap'in hazır olur:** aşamalar, her aşamanın sonunda bir proje, "bu aşamayı geçtin mi?" kontrol listesi, haftalık program, takılınca ne yapacağın ve ilk haftanın adımları.
-
-### Kurulum
-
-**GitHub'dan ekle (en kolayı):** Claude'da **Plugins**'i aç, **Add → Add marketplace**'e tıkla ve `https://github.com/Mersbyte/software-roadmap` adresini yapıştır. Sonra **Software Roadmap** plugin'ini ekle.
-
-**ZIP ile:** Repoyu **Code → Download ZIP** ile indir. Claude'da **Plugins → Add → Upload plugin**'e tıklayıp ZIP'i seç.
-
-**Claude Code:** `claude plugin marketplace add Mersbyte/software-roadmap` ve ardından `claude plugin install software-roadmap@software-roadmap` komutlarını çalıştır.
-
-### Kullanım
-
-Yeni bir sohbet aç ve "Yazılım öğrenmek için bana roadmap yap" gibi bir şey yaz. Gerisini Claude halleder.
