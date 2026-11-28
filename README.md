@@ -15,6 +15,17 @@ Claude interviews you first (your goal, time, budget, country, level, how you li
 
 Fields covered: web, mobile, games, AI / data, cyber security, electronics / embedded, and "I don't know yet" (it helps you explore first).
 
+## Why this one?
+
+There are many roadmap generators. Most ask for a topic and give you a generic plan. This one is different:
+
+- **It interviews you first.** Not just "what do you want to learn", but your budget (free, one-time or monthly), your country and where you want to work, your work permit if you live abroad, how many hours you really have, and why you quit last time.
+- **It checks the real job market.** Claude searches current job listings and junior salaries in your country, so the plan teaches what employers there actually ask for.
+- **It's honest.** If you think you'll be job-ready in one month, it tells you how long it really takes, with numbers, and gives you a goal you can actually reach.
+- **It's built to keep you going.** Every phase ends with a small project and a checklist. You get a routine for when you're stuck and a weekly check-in, because most self-taught learners quit around month two.
+- **It's not selling anything.** It isn't tied to any course platform. It recommends the best free resources, or the best paid ones that fit your budget.
+- **It works for zero knowledge, in any language.** Technical terms are explained the first time they appear.
+
 ## Install
 
 ### Claude app: add from GitHub (easiest)
