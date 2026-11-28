@@ -1,0 +1,14 @@
+{
+  "name": "software-roadmap",
+  "owner": {
+    "name": "Mers"
+  },
+  "description": "A plugin that builds a personal, realistic software learning roadmap, even from zero.",
+  "plugins": [
+    {
+      "name": "software-roadmap",
+      "source": "./",
+      "description": "Personal, realistic roadmap to learn software, even from zero."
+    }
+  ]
+}
